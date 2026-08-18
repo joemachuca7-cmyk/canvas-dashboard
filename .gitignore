@@ -1,0 +1,6 @@
+.claude/
+__pycache__/
+*.pyc
+
+# Contains a real Canvas access token — never commit this
+canvas-dashboard/config.json
